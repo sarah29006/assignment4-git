@@ -1,3 +1,8 @@
-a = 1
-b = 2
-print(a + b)
+def add(a, b):
+    return a + b
+
+def mult(a, b):
+    return a * b
+
+print(add(1, 2))
+print(mult(1, 2))
